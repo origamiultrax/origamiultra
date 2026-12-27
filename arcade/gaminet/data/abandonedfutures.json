@@ -49,7 +49,7 @@
   "monument",
   "generic"
  ],
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "records": [
   {
    "id": "palace-of-the-soviets",
@@ -296,7 +296,7 @@
     "dubailand"
    ],
    "added": "2026-10-31",
-   "verified": "2026-11-15",
+   "verified": "2026-12-21",
    "fig": "ryugyong-hotel",
    "watch": true
   },
@@ -377,7 +377,7 @@
     "meadowlands-xanadu"
    ],
    "added": "2026-10-31",
-   "verified": "2026-11-15",
+   "verified": "2026-12-21",
    "fig": "six-flags-new-orleans",
    "watch": true
   },
@@ -657,7 +657,7 @@
     "sathorn-unique-tower"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "imperial-hotel-tokyo",
@@ -762,7 +762,7 @@
     "chicago-spire"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "tatlins-tower",
@@ -875,7 +875,7 @@
     "epcot-city"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "biosphere-2",
@@ -996,11 +996,15 @@
     [
      "2026",
      "The developer reports about 20,000 residents in 66 completed blocks, says no new residential launches are planned and turns to commercial and industrial land."
+    ],
+    [
+     "Aug 2026",
+     "The master developer, Country Garden Pacificview, is renamed Pacificview Development Group after a privatisation exercise intended to insulate the project from its parent’s debt problems."
     ]
    ],
    "built": "Apartment blocks, hotels, a show gallery, roads and a few schools on the first reclaimed island.",
    "happened": "Sales collapsed after 2018 and again in the pandemic, and the developer fell into a debt crisis. The city holds a small fraction of its planned population.",
-   "current": "Partially realized. The developer reports about 20,000 residents, a company figure, and is shifting from housing to commercial and industrial development. Government incentives since 2024 aim to revive it.",
+   "current": "Partially realized. The developer reports about 20,000 residents, a company figure, and is shifting from housing to commercial and industrial development. Government incentives since 2024 aim to revive it. The master developer was renamed Pacificview Development Group in August 2026; the New Straits Times notes that the change does not by itself mean a change of ownership or a full separation from Country Garden.",
    "sources": [
     [
      "Wikipedia: Forest City, Johor",
@@ -1013,6 +1017,10 @@
     [
      "The Edge Malaysia: Playing the long game at Forest City (Oct 2026)",
      "https://theedgemalaysia.com/node/819942"
+    ],
+    [
+     "New Straits Times: Forest City cuts ties with Country Garden (Dec 2026)",
+     "https://www.nst.com.my/amp/property/2026/12/1589794/forest-city-cuts-country-garden-ties"
     ]
    ],
    "rel": [
@@ -1020,7 +1028,7 @@
     "ryugyong-hotel"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "sanzhi-ufo-houses",
@@ -1153,7 +1161,7 @@
     "palace-of-the-soviets"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "fordlandia",
@@ -1226,7 +1234,7 @@
     "forest-city"
    ],
    "added": "2026-11-01",
-   "verified": "2026-11-15"
+   "verified": "2026-12-21"
   },
   {
    "id": "robin-hood-gardens",
@@ -1505,7 +1513,7 @@
     "palace-of-the-soviets"
    ],
    "added": "2026-11-15",
-   "verified": "2026-11-15",
+   "verified": "2026-12-21",
    "watch": true
   },
   {
@@ -1579,6 +1587,740 @@
    ],
    "added": "2026-11-15",
    "verified": "2026-11-15",
+   "watch": false
+  },
+  {
+   "id": "torre-de-david",
+   "no": "AF-0024",
+   "name": "Torre de David (Centro Financiero Confinanzas)",
+   "loc": "Caracas, Venezuela",
+   "country": "Venezuela",
+   "decade": "1990s",
+   "y": 1990,
+   "type": "Unfinished office and hotel complex",
+   "style": "Late modernist high-rise financial centre: a main tower with a rooftop heliport, a lower tower, an atrium and a parking podium",
+   "people": "Enrique Gómez and Associates (architects); David Brillembourg (developer); Brewer and Brewer Engineers (structure)",
+   "status": "AB",
+   "fig": "tower-shell",
+   "vision": "A financial centre in central Caracas for national and international businesses, with offices, a hotel and serviced apartments. The main tower, Torre A, was to carry a heliport, and the complex included a second tower, an atrium with a conference room and twelve floors of parking.",
+   "tl": [
+    [
+     "1990",
+     "Construction begins."
+    ],
+    [
+     "1993",
+     "David Brillembourg, the main investor, dies."
+    ],
+    [
+     "1994",
+     "Work stops during the Venezuelan banking crisis and the government takes control of the complex."
+    ],
+    [
+     "2001",
+     "The government offers the complex at auction; no bid is made."
+    ],
+    [
+     "Oct 2007",
+     "More than 200 families occupy the unfinished tower."
+    ],
+    [
+     "2011",
+     "About 700 families, some 2,500 people, are reported to be living in it, up to the 28th floor."
+    ],
+    [
+     "2012",
+     "An exhibition on the occupied tower by Urban-Think Tank wins a Golden Lion at the Venice Architecture Biennale."
+    ],
+    [
+     "22 Jul 2014",
+     "The government begins moving residents to new housing in Cúa, south of Caracas; the relocation is complete by 2015."
+    ],
+    [
+     "Aug 2018",
+     "Earthquakes damage the upper floors."
+    ],
+    [
+     "Jul 2026",
+     "After earthquakes on 24 June break columns under the elevated water tank, the Caracas mayor’s office says a controlled demolition of the tank is being prepared."
+    ]
+   ],
+   "built": "The structure of the main tower, about 45 storeys, with the other buildings of the complex, but without lifts, electricity, running water, windows or, in many places, walls. Its height is given as 171 metres by some sources and 190 metres by others.",
+   "happened": "The death of its developer and the 1994 banking crisis stopped the project, and later plans for its reuse came to nothing. From 2007 it became one of the world’s tallest informal settlements, with residents building homes, shops and services on its open floors, until the government cleared it in 2014–2015.",
+   "current": "Abandoned and unfinished. It has stood empty since the 2015 relocation. In July 2026 the Caracas mayor’s office said a controlled demolition of its earthquake-damaged water tank was being prepared; no later report confirms it has been carried out.",
+   "sources": [
+    [
+     "Wikipedia: Centro Financiero Confinanzas",
+     "https://en.wikipedia.org/wiki/Centro_Financiero_Confinanzas"
+    ],
+    [
+     "El Diario: Anunciaron la demolición controlada del tanque aéreo de la Torre de David (8 July 2026)",
+     "https://eldiario.com/2026/07/08/anunciaron-demolicion-controlada-tanque-aereo-torre-de-david/"
+    ],
+    [
+     "Q Costa Rica: Venezuela’s Torre David, from vertical slum to ghost tower",
+     "https://qcostarica.com/venezuelas-torre-david-from-vertical-slum-to-ghost-tower/"
+    ],
+    [
+     "CTBUH Skyscraper Center: Centro Financiero Confinanzas",
+     "https://www.skyscrapercenter.com/building/wd/1992"
+    ]
+   ],
+   "rel": [
+    "sathorn-unique-tower",
+    "ryugyong-hotel"
+   ],
+   "added": "2026-11-22",
+   "verified": "2026-12-21",
+   "watch": true
+  },
+  {
+   "id": "habitat-67",
+   "no": "AF-0025",
+   "name": "Habitat 67",
+   "loc": "Montreal, Quebec, Canada",
+   "country": "Canada",
+   "decade": "1960s",
+   "y": 1964,
+   "type": "Modular housing complex",
+   "style": "Brutalism: prefabricated concrete boxes stacked in a stepped, open cluster",
+   "people": "Moshe Safdie (architect); August Komendant (structural engineer); Canadian Corporation for the 1967 World Exposition (developer)",
+   "status": "PR",
+   "fig": "pods",
+   "vision": "A prototype for dense urban housing built from identical factory-made modules, giving every home privacy, daylight and a garden on the roof of the unit below. It grew out of Safdie’s 1961 thesis at McGill University and was conceived as the first phase of a far larger complex: sources give the original target as about 1,000 or about 1,200 homes.",
+   "tl": [
+    [
+     "1961",
+     "Safdie develops the modular housing idea in his thesis at McGill University."
+    ],
+    [
+     "1964",
+     "Construction begins on the Cité du Havre peninsula as a pavilion for Expo 67."
+    ],
+    [
+     "Apr 1967",
+     "Expo 67 opens, with Habitat 67 shown as a housing exhibit."
+    ],
+    [
+     "1968",
+     "Units are let as rental homes by the federal housing agency, CMHC."
+    ],
+    [
+     "1985–1986",
+     "The building passes from federal ownership to its residents; sources differ on whether this was a direct purchase in 1985 or a 1986 sale through an intermediary."
+    ],
+    [
+     "2009",
+     "The Quebec government grants it heritage status."
+    ]
+   ],
+   "built": "Only the first phase: 354 prefabricated concrete modules arranged in up to 12 storeys, forming 158 homes, with pedestrian streets and three lift cores. Some homes have since been joined, leaving about 146.",
+   "happened": "Funding covered only a reduced first phase, and the smaller scale raised the cost of each module, so the wider complex was never built. Figures for the final cost differ between sources, from about 12 million to about 22 million Canadian dollars. The building became a well-known private residence and a reference point for modular housing.",
+   "current": "Partially realized. The completed fragment is occupied as private homes, owned by its residents, and is a protected heritage building; guided tours are offered.",
+   "sources": [
+    [
+     "Wikipedia: Habitat 67",
+     "https://en.wikipedia.org/wiki/Habitat_67"
+    ],
+    [
+     "The Canadian Encyclopedia: Habitat 67",
+     "https://thecanadianencyclopedia.ca/en/article/habitat-67"
+    ]
+   ],
+   "rel": [
+    "nakagin-capsule-tower",
+    "robin-hood-gardens"
+   ],
+   "added": "2026-11-22",
+   "verified": "2026-11-22",
+   "watch": false
+  },
+  {
+   "id": "plan-for-greater-baghdad",
+   "no": "AF-0026",
+   "name": "Plan for Greater Baghdad",
+   "loc": "Baghdad, Iraq",
+   "country": "Iraq",
+   "decade": "1950s",
+   "y": 1957,
+   "type": "Cultural centre and civic plan",
+   "style": "Late Frank Lloyd Wright: circular and spiral forms drawn from Mesopotamian and One Thousand and One Nights imagery",
+   "people": "Frank Lloyd Wright (architect); government of the Kingdom of Iraq under King Faisal II (client)",
+   "status": "NC",
+   "fig": "complex",
+   "vision": "Commissioned to design an opera house, Wright proposed instead a cultural centre on an island in the Tigris, which he called Edena. It was to hold an opera house seating up to 7,000 beneath a crescent arch, museums, galleries, a bazaar and gardens, a 91-metre gilded statue of Harun al-Rashid on a spiral base, and a university on the river bank linked by bridges.",
+   "tl": [
+    [
+     "Jan 1957",
+     "Wright receives a government commission for an opera house in Baghdad and accepts it before the end of the month."
+    ],
+    [
+     "May 1957",
+     "Wright, then aged 90, visits Baghdad and chooses an island in the Tigris, known as Pig Island, as the site."
+    ],
+    [
+     "1957–1958",
+     "He draws the expanded plan for the island, the opera house, the monument and a university campus."
+    ],
+    [
+     "14 Jul 1958",
+     "King Faisal II is killed in a coup and a new government led by Abd al-Karim Qasim takes power."
+    ],
+    [
+     "1958–1959",
+     "The new government at first indicates it will continue with Wright, then objects to the scale and work stops. Wright dies in April 1959."
+    ]
+   ],
+   "built": "Nothing of Wright’s plan was built. The drawings survive in the Frank Lloyd Wright Foundation Archives, held by the Museum of Modern Art and Columbia University’s Avery Architectural and Fine Arts Library.",
+   "happened": "Wright was one of several Western architects invited by the Iraqi monarchy in the 1950s; others included Walter Gropius and Le Corbusier. The 1958 revolution ended the programme’s patronage, and the new government judged the island scheme too extravagant. Gropius’s university plan was the one taken forward and became the University of Baghdad.",
+   "current": "Never constructed. Wright’s opera house design is reputed to have been adapted for the Gammage Memorial Auditorium at Arizona State University, completed after his death. Sources differ on what inspired the spiral monument: the Malwiya minaret at Samarra or, in one scholar’s reading, Borromini’s Sant’Ivo alla Sapienza in Rome.",
+   "sources": [
+    [
+     "Wikipedia: Plan for Greater Baghdad",
+     "https://en.wikipedia.org/wiki/Plan_for_Greater_Baghdad"
+    ],
+    [
+     "Phaidon: When Frank Lloyd Wright tried to make Eden in Iraq",
+     "https://staging2.phaidon.com/agenda/architecture/articles/2017/june/14/when-frank-lloyd-wright-tried-to-make-eden-in-iraq"
+    ],
+    [
+     "Arab America: Frank Lloyd Wright’s unbuilt plan for Greater Baghdad",
+     "https://www.arabamerica.com/frank-lloyd-wrights-unbuilt-plan-for-greater-baghdad"
+    ]
+   ],
+   "rel": [
+    "plan-voisin",
+    "palace-of-the-soviets"
+   ],
+   "added": "2026-11-29",
+   "verified": "2026-11-29",
+   "watch": false
+  },
+  {
+   "id": "consonno",
+   "no": "AF-0027",
+   "name": "Consonno",
+   "loc": "Olginate, province of Lecco, Italy",
+   "country": "Italy",
+   "decade": "1960s",
+   "y": 1962,
+   "type": "Leisure resort town",
+   "style": "Eclectic pleasure-ground architecture: a minaret, a Chinese pagoda and a mock medieval gateway on a cleared hilltop",
+   "people": "Mario Bagno (entrepreneur and owner)",
+   "status": "AB",
+   "fig": "theme-park",
+   "vision": "An entrepreneur bought an entire hill village near Lake Como and set out to turn it into a “city of toys”, a resort of hotels, restaurants, dance halls and attractions for weekend visitors from Milan, later called the Las Vegas of Brianza. A zoo, a racecourse and sports grounds were planned.",
+   "tl": [
+    [
+     "8 Jan 1962",
+     "Mario Bagno buys the village for 22.5 million lire."
+    ],
+    [
+     "1960s",
+     "He demolishes every building except the church of San Maurizio, its chaplain’s house and the cemetery, and reshapes the hills with explosives."
+    ],
+    [
+     "Late 1960s–early 1970s",
+     "The resort is at its height, with the Gran Hotel Plaza, a gallery topped by a minaret, a pagoda, a dance hall and a small panoramic railway."
+    ],
+    [
+     "1976",
+     "A landslide buries the access road and visitors stop coming. Wikipedia records further slides in 1977; one account also describes slides in 1966 and 1967 caused by the blasting."
+    ],
+    [
+     "1980s",
+     "Bagno converts the Gran Hotel Plaza into a retirement home for the elderly."
+    ],
+    [
+     "1995",
+     "Bagno dies. Sources differ on whether the retirement home ended then or continued in decline until it closed in 2007."
+    ],
+    [
+     "2007",
+     "A rave causes further damage. The Friends of Consonno association is founded the same year."
+    ],
+    [
+     "2014–2015",
+     "Bagno’s heirs try without success to sell the complex."
+    ]
+   ],
+   "built": "Most of the resort: the hotel, the minaret gallery, the pagoda, restaurants, a dance hall, a medieval-style castle gateway (since replaced by an unfinished concrete structure), a small railway and arched road signs with slogans. The zoo, racecourse and sports facilities were never built.",
+   "happened": "The 1976 landslide cut the resort off just as its novelty was fading, and attempts to clear and repair the road were largely unsuccessful. A later reuse as a retirement home failed, and the remaining buildings were left to decay and vandalism.",
+   "current": "Abandoned and privately owned by Bagno’s heirs. The buildings are unsafe and fenced, and the site is reached on foot or on limited days by car. A volunteer association runs a bar in a former restaurant and holds local festivals there, and the village has hosted the Nascondino (hide-and-seek) World Championship.",
+   "sources": [
+    [
+     "Wikipedia: Consonno",
+     "https://en.wikipedia.org/wiki/Consonno"
+    ],
+    [
+     "Slate / Atlas Obscura: Nature’s revenge, the story of Consonno",
+     "https://www.slate.com/blogs/atlas_obscura/2013/12/04/abandoned_consonno_italy_s_lost_city_of_toys_near_milan.html"
+    ],
+    [
+     "Smithsonian Magazine: Inside the world’s only hide-and-go-seek championship",
+     "https://www.smithsonianmag.com/travel/inside-worlds-only-hide-and-go-seek-championship-180964595/"
+    ]
+   ],
+   "rel": [
+    "nara-dreamland",
+    "six-flags-new-orleans"
+   ],
+   "added": "2026-11-29",
+   "verified": "2026-11-29",
+   "watch": false
+  },
+  {
+   "id": "sydney-opera-house",
+   "no": "AF-0028",
+   "name": "Sydney Opera House",
+   "loc": "Bennelong Point, Sydney, Australia",
+   "country": "Australia",
+   "decade": "1950s",
+   "y": 1959,
+   "type": "Performing arts centre",
+   "style": "Expressionist modernism: precast concrete shells on a stepped granite-clad podium",
+   "people": "Jørn Utzon (competition-winning architect); Peter Hall, Lionel Todd and David Littlemore (completing architects); Ove Arup & Partners (engineers); New South Wales Government",
+   "status": "RA",
+   "fig": "generic",
+   "vision": "Utzon’s competition design set two halls side by side under sail-like shells: a major hall for both opera and concerts and a minor hall for stage productions. He planned curtains of glass hanging from the shells on plywood and brass mullions, and plywood interiors with his own acoustic and seating designs.",
+   "tl": [
+    [
+     "13 Sep 1955",
+     "Premier Joseph Cahill launches an international design competition, which draws 233 entries from 32 countries."
+    ],
+    [
+     "29 Jan 1957",
+     "Jørn Utzon is announced as the winner. The estimate is £3.5 million, with completion planned for Australia Day 1963."
+    ],
+    [
+     "Mar 1959",
+     "Construction of the podium begins. Wikipedia gives 2 March in its text and 1 March in its infobox."
+    ],
+    [
+     "1963",
+     "Work on the roof shells begins; the last of 2,194 precast shell segments is placed on 17 January 1967."
+    ],
+    [
+     "28 Feb 1966",
+     "Utzon leaves the project after Public Works Minister Davis Hughes withholds fees and payment for plywood prototypes. Accounts of the meeting and the sums owed differ between sources."
+    ],
+    [
+     "19 Apr 1966",
+     "Peter Hall, Lionel Todd and David Littlemore are appointed to complete the building."
+    ],
+    [
+     "20 Oct 1973",
+     "Queen Elizabeth II formally opens the building, ten years late at a cost of about A$102 million."
+    ],
+    [
+     "1999",
+     "The Opera House trust appoints Utzon as a design consultant."
+    ],
+    [
+     "2004",
+     "The Utzon Room, the first interior rebuilt to an Utzon design, opens."
+    ],
+    [
+     "2007",
+     "The building is inscribed as a UNESCO World Heritage Site."
+    ],
+    [
+     "29 Nov 2008",
+     "Utzon dies without having returned to see the finished building."
+    ]
+   ],
+   "built": "The podium and the shell roofs largely as Utzon designed them. The glass walls, the interiors and the arrangement of the halls were redesigned by Hall, Todd and Littlemore.",
+   "happened": "After Utzon’s departure his plywood interiors and acoustic designs were scrapped. The major hall, meant for opera and concerts, became a single-purpose Concert Hall, and opera and ballet moved into the minor hall, now the Joan Sutherland Theatre, which Wikipedia describes as inadequate for large-scale productions. The glass walls were built with a different system.",
+   "current": "Open and in full use as Australia’s best-known performing arts centre. Since 1999 renovations have followed design principles agreed with Utzon, but the interiors remain largely those completed in 1973 rather than his own.",
+   "sources": [
+    [
+     "Wikipedia: Sydney Opera House",
+     "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+    ],
+    [
+     "Sydney Opera House: Utzon departs the House",
+     "https://www.sydneyoperahouse.com/our-story/utzon-departs-the-house"
+    ],
+    [
+     "Sydney Opera House: Peter Hall and the completion of the Opera House",
+     "https://sydneyoperahouse.com/our-story/peter-hall-and-completion-opera-house"
+    ]
+   ],
+   "rel": [
+    "imperial-hotel-tokyo",
+    "habitat-67"
+   ],
+   "added": "2026-12-06",
+   "verified": "2026-12-06",
+   "watch": false
+  },
+  {
+   "id": "euston-arch",
+   "no": "AF-0029",
+   "name": "Euston Arch",
+   "loc": "Euston, London, United Kingdom",
+   "country": "United Kingdom",
+   "decade": "1830s",
+   "y": 1837,
+   "type": "Railway gateway (propylaeum)",
+   "style": "Greek Revival Doric propylaeum in Yorkshire sandstone, 70 ft (21 m) high",
+   "people": "Philip Hardwick (architect); William Cubitt (builder); London and Birmingham Railway",
+   "status": "PF",
+   "fig": "monument",
+   "vision": "The London and Birmingham Railway built a monumental Doric gateway at the entrance to its London terminus, a ceremonial threshold to the new railway age. It cost £35,000 and was paired with the company’s terminus at Curzon Street in Birmingham.",
+   "tl": [
+    [
+     "1837",
+     "The arch, designed by Philip Hardwick and built by William Cubitt, is completed at Euston."
+    ],
+    [
+     "1938",
+     "A plan by the LMS to rebuild Euston would have removed it; the war halts the scheme."
+    ],
+    [
+     "Jan 1960",
+     "The British Transport Commission gives notice that it will demolish the station, including the listed arch and Great Hall."
+    ],
+    [
+     "24 Oct 1961",
+     "A delegation meets Prime Minister Harold Macmillan, who refuses to save the arch despite a campaign involving John Betjeman, Nikolaus Pevsner and the Victorian Society."
+    ],
+    [
+     "Dec 1961",
+     "Demolition begins, carried out by hand by Leonard Fairclough Ltd."
+    ],
+    [
+     "1962",
+     "Much of the stone is used to fill a hole in the bed of the Prescott Channel, part of the River Lea system in east London."
+    ],
+    [
+     "1994",
+     "Historian Dan Cruickshank identifies the buried stone; Wikipedia says at least 60 per cent, other accounts more than half."
+    ],
+    [
+     "1996",
+     "Cruickshank launches the Euston Arch Trust to rebuild the arch."
+    ],
+    [
+     "May 2009",
+     "British Waterways raises many more stones from the channel during waterway works linked to the Olympic Park."
+    ],
+    [
+     "2015",
+     "Four recovered sculpted stones are displayed beside Euston station from April to May."
+    ],
+    [
+     "2014–2016",
+     "Successive transport ministers say they would like the arch rebuilt as part of the HS2 redevelopment of Euston."
+    ]
+   ],
+   "built": "The full gateway with its lodges stood for 124 years. The westernmost pier and lodge were removed in 1881, and the 1960s station was built without it.",
+   "happened": "The arch was demolished for the 1960s rebuilding of Euston after the government declined to pay for it to be moved. Its stone was dispersed: much went into the Prescott Channel, some into the gardens of people involved in the demolition, and its iron gates went to the National Railway Museum in York.",
+   "current": "Preserved fragments. Recovered stones survive and some are displayed in the Doric Arch pub at Euston station. The Euston Arch Trust still proposes rebuilding it near its original site, but the sources consulted record no decision to do so, and the HS2 redevelopment of Euston was delayed in 2023.",
+   "sources": [
+    [
+     "Wikipedia: Euston Arch",
+     "https://en.wikipedia.org/wiki/Euston_Arch"
+    ],
+    [
+     "Londonist: Arise, poor Doric: Euston Arch stones recovered",
+     "https://londonist.com/2009/05/alas_poor_doric_stones_from_euston"
+    ],
+    [
+     "Londonist: Stones from Euston Arch go on display",
+     "https://londonist.com/2015/04/stones-from-euston-arch-go-on-display"
+    ],
+    [
+     "OnLondon: Euston Arch, forward to the past with High Speed 2",
+     "https://www.onlondon.co.uk/euston-arch-forward-to-the-past-with-high-speed-2/amp"
+    ]
+   ],
+   "rel": [
+    "robin-hood-gardens",
+    "palast-der-republik"
+   ],
+   "added": "2026-12-06",
+   "verified": "2026-12-21",
+   "watch": true
+  },
+  {
+   "id": "hall-of-nations",
+   "no": "AF-0030",
+   "name": "Hall of Nations",
+   "loc": "Pragati Maidan, New Delhi, India",
+   "country": "India",
+   "decade": "1970s",
+   "y": 1972,
+   "type": "Exhibition hall",
+   "style": "Brutalist space frame in cast-in-situ reinforced concrete, a truncated pyramid of triangulated members",
+   "people": "Raj Rewal (architect); Mahendra Raj (structural engineer); India Trade Promotion Organisation (owner)",
+   "status": "DM",
+   "fig": "monument",
+   "vision": "Built for the Asia 72 international trade fair, marking 25 years of Indian independence, the hall was meant to show what a young nation could build with local concrete and manual labour. It was described as the world’s first, and then the largest, space-frame structure in reinforced concrete.",
+   "tl": [
+    [
+     "1972",
+     "Prime Minister Indira Gandhi inaugurates the Hall of Nations for the Asia 72 trade fair, after about 22 months of construction."
+    ],
+    [
+     "1972–2016",
+     "The hall serves as the centrepiece of the Pragati Maidan exhibition grounds and hosts the annual India International Trade Fair."
+    ],
+    [
+     "Nov 2015",
+     "Redevelopment plans for Pragati Maidan are revealed. The Museum of Modern Art and the Centre Pompidou object and ask for the buildings to be preserved."
+    ],
+    [
+     "Feb 2017",
+     "The Heritage Conservation Committee applies a rule that only buildings more than 60 years old can be considered for heritage status. The hall is about 45 years old."
+    ],
+    [
+     "20 Apr 2017",
+     "The Delhi High Court dismisses a petition by Raj Rewal seeking to preserve the Hall of Nations, the Hall of Industries and the Nehru Pavilion. Further hearings in a related case are scheduled for 27 April and 1 May."
+    ],
+    [
+     "23–24 Apr 2017",
+     "The India Trade Promotion Organisation demolishes the hall overnight, together with the Hall of Industries and the Nehru Pavilion."
+    ],
+    [
+     "26 Jul 2023",
+     "Bharat Mandapam, the new Integrated Exhibition-cum-Convention Centre on the site, is inaugurated. It hosts the G20 summit that September."
+    ]
+   ],
+   "built": "The complete hall was built and used for some 45 years, with the neighbouring Halls of Industries and the Nehru Pavilion, also by Rewal.",
+   "happened": "The trade promotion organisation judged the halls surplus to its plans for a larger convention centre. Heritage protection was refused on grounds of age, and the buildings were demolished while court proceedings and international protests were still under way. Rewal called the demolition an outrage.",
+   "current": "Demolished. The site is occupied by Bharat Mandapam, a convention centre that cost more than ₹2,600 crore. The hall survives in drawings, models and photographs.",
+   "sources": [
+    [
+     "Wikipedia: Hall of Nations",
+     "https://en.wikipedia.org/wiki/Hall_of_Nations"
+    ],
+    [
+     "MoMA Post: Remembering the Hall of Nations, New Delhi (2017)",
+     "https://post.moma.org/remembering-the-hall-of-nations-new-delhi/"
+    ],
+    [
+     "The Architect’s Newspaper: India flattens its iconic Hall of Nations building (Apr 2017)",
+     "https://www.archpaper.com/2017/04/hall-of-nations-new-delhi/"
+    ],
+    [
+     "Business Standard (PTI): Delhi’s iconic Hall of Nations demolished (Apr 2017)",
+     "https://www.business-standard.com/amp/article/pti-stories/delhi-s-iconic-hall-of-nations-demolished-117042401007_1.html"
+    ],
+    [
+     "Wikipedia: Bharat Mandapam",
+     "https://en.wikipedia.org/wiki/Bharat_Mandapam"
+    ]
+   ],
+   "rel": [
+    "palast-der-republik",
+    "pyramid-of-tirana"
+   ],
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "watch": false
+  },
+  {
+   "id": "kolmanskop",
+   "no": "AF-0031",
+   "name": "Kolmanskop",
+   "loc": "Near Lüderitz, ǁKaras Region, Namibia",
+   "country": "Namibia",
+   "decade": "1900s",
+   "y": 1908,
+   "type": "Diamond-mining town",
+   "style": "German colonial town of houses, public buildings and industrial plant in the Namib Desert",
+   "people": "Zacharias Lewala (discoverer); August Stauch (railway inspector); German mining companies; later De Beers and Namdeb",
+   "status": "AB",
+   "fig": "generic",
+   "vision": "After diamonds were found beside the railway in 1908, German miners built a prosperous town in the desert. It was meant to offer the comforts of a German town: a hospital, school, ballroom, theatre, casino, skittle alley, ice factory and power station.",
+   "tl": [
+    [
+     "1908",
+     "Railway worker Zacharias Lewala finds a diamond while clearing sand from the line and shows it to his supervisor, August Stauch. A diamond rush follows and the German Empire declares a large prohibited zone, the Sperrgebiet."
+    ],
+    [
+     "1912",
+     "The diggings produce about a million carats a year, some 11.7 per cent of world output, according to National Geographic. About 1,000 people live in the town at its height."
+    ],
+    [
+     "1914–1918",
+     "The town begins to decline during the First World War as the diamond field is depleted."
+    ],
+    [
+     "1928",
+     "The richest diamond deposits then known are found on beach terraces near the Orange River, about 270 km to the south. Many residents leave for the new fields."
+    ],
+    [
+     "1956",
+     "The town is finally abandoned."
+    ],
+    [
+     "2002",
+     "A local company, Ghost Town Tours, is awarded the concession to run the town as a tourist attraction."
+    ]
+   ],
+   "built": "A complete small town was built and occupied for nearly five decades. It is credited with the first X-ray station in the southern hemisphere; a claim that it had Africa’s first tram is not well sourced.",
+   "happened": "The town existed only for the diamonds. When the local field ran down and far richer deposits were found to the south, its people left, many abandoning houses and possessions. Sand has since drifted into the buildings.",
+   "current": "Abandoned, with no residents. The town lies inside the Sperrgebiet, is run by Namdeb, a company owned jointly by the Namibian government and De Beers, and can be visited with a permit. Several buildings have deteriorated markedly; brown hyenas shelter in them.",
+   "sources": [
+    [
+     "Wikipedia: Kolmanskop",
+     "https://en.wikipedia.org/wiki/Kolmanskop"
+    ],
+    [
+     "National Geographic: Eerie, fascinating pictures of Kolmanskop, a desert diamond ghost town",
+     "https://www.nationalgeographic.com/travel/article/eerie-fascinating-pictures-kolmanskop-desert-diamond-ghost-town"
+    ],
+    [
+     "Atlas Obscura: Kolmanskop",
+     "https://atlasobscura.com/places/kolmanskop"
+    ]
+   ],
+   "rel": [
+    "fordlandia",
+    "consonno"
+   ],
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "watch": false
+  },
+  {
+   "id": "kowloon-walled-city",
+   "no": "AF-0032",
+   "name": "Kowloon Walled City",
+   "loc": "Kowloon City, Kowloon, Hong Kong",
+   "country": "Hong Kong",
+   "decade": "1840s",
+   "y": 1847,
+   "type": "Walled fort turned high-density informal city",
+   "style": "Qing garrison fort, later a self-built mass of some 300 to 350 interlocking residential blocks",
+   "people": "Qing government (fort); its residents (post-war city); Hong Kong Government (demolition and park); Architectural Services Department (park design)",
+   "status": "PF",
+   "fig": "complex",
+   "vision": "A Qing garrison town, its defences strengthened with a wall after Hong Kong Island was ceded to Britain in 1842. After the Second World War it became something no one had planned: a dense city of residential blocks built without government control on a site of about 2.6 hectares.",
+   "tl": [
+    [
+     "1847",
+     "The defensive wall and the Yamen, the garrison headquarters, are completed."
+    ],
+    [
+     "1898",
+     "The Convention for the Extension of Hong Kong Territory leases the New Territories to Britain but excludes the walled city, then home to about 700 people."
+    ],
+    [
+     "1941–1945",
+     "During the Japanese occupation the wall is torn down and its stone used to extend Kai Tak Airport."
+    ],
+    [
+     "1950",
+     "A fire in January destroys more than 2,500 huts and leaves about 17,000 people homeless."
+    ],
+    [
+     "1971–1981",
+     "Official censuses record 10,004 residents in 1971 and 14,617 in 1981."
+    ],
+    [
+     "1987",
+     "On 14 January the decision to clear the city is announced. A government survey that year counts about 33,000 residents."
+    ],
+    [
+     "1991–1992",
+     "Residents are evicted between November 1991 and July 1992 after compensation of about HK$2.7 billion."
+    ],
+    [
+     "1993–1994",
+     "Demolition begins on 23 March 1993 and ends in April 1994. The granite plaques and foundations of the South Gate are unearthed."
+    ],
+    [
+     "1995",
+     "Kowloon Walled City Park, designed after the gardens of the early Qing dynasty, opens on 22 December."
+    ]
+   ],
+   "built": "The 1847 fort, then from the 1950s a continuous mass of residential blocks. Kai Tak Airport, about 800 metres away, limited them to 13 or 14 storeys.",
+   "happened": "Excluded from the 1898 lease and claimed by both Britain and China, the city was left largely unregulated. Its population density was among the highest ever recorded. Sources give between about 1.2 and 1.3 million people per square kilometre, and informal estimates of its population reached 50,000. The 1984 Sino-British Joint Declaration laid the groundwork for its clearance.",
+   "current": "Demolished and replaced by Kowloon Walled City Park. The Yamen, the only building left from the walled city, has been restored and is a declared monument housing an exhibition. The remains of the South Gate, two cannons dating from 1802, inscribed stones, old wells and foundations of the wall are preserved in the park.",
+   "sources": [
+    [
+     "Wikipedia: Kowloon Walled City",
+     "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+    ],
+    [
+     "Wikipedia: Kowloon Walled City Park",
+     "https://en.wikipedia.org/wiki/Kowloon_Walled_City_Park"
+    ],
+    [
+     "LCSD: Kowloon Walled City Park, the Yamen",
+     "https://lcsd.gov.hk/en/parks/kwcp/yamen.html"
+    ],
+    [
+     "LCSD: Kowloon Walled City Park, the Old South Gate",
+     "https://www.lcsd.gov.hk/en/parks/kwcp/gate.html"
+    ]
+   ],
+   "rel": [
+    "torre-de-david",
+    "pruitt-igoe"
+   ],
+   "added": "2026-12-21",
+   "verified": "2026-12-21",
+   "watch": false
+  },
+  {
+   "id": "cenotaph-for-newton",
+   "no": "AF-0033",
+   "name": "Cenotaph for Newton",
+   "loc": "Unsited; designed in Paris, France",
+   "country": "France",
+   "decade": "1780s",
+   "y": 1784,
+   "type": "Memorial (cenotaph)",
+   "style": "Visionary Neoclassicism: a giant sphere set in a tiered cylindrical base ringed with cypress trees",
+   "people": "Étienne-Louis Boullée",
+   "status": "NC",
+   "fig": "monument",
+   "vision": "An empty tomb honouring Isaac Newton: a sphere about 150 metres high, taller than the Great Pyramid, set in a tiered base and surrounded by hundreds of cypress trees. A small sarcophagus would lie at the lower pole of the hollow interior. By day, light entering through small openings in the shell would make the vault look like a starry night sky; by night, a glowing armillary sphere hung at the centre would light it.",
+   "tl": [
+    [
+     "1727",
+     "Newton dies and is buried in Westminster Abbey."
+    ],
+    [
+     "1784",
+     "Boullée draws the cenotaph, with an elevation, a plan and sections showing its day and night effects, and dedicates it to Newton. The drawings are engraved and circulated among architects."
+    ],
+    [
+     "1799",
+     "Boullée dies in Paris. The cenotaph and his other large public projects remain on paper."
+    ],
+    [
+     "1953",
+     "His treatise Architecture, essai sur l’art, covering his work from 1778 to 1788, is published for the first time, edited by Helen Rosenau."
+    ]
+   ],
+   "built": "Nothing. The design exists only as drawings, now held by the Bibliothèque nationale de France.",
+   "happened": "The cenotaph was conceived as an ideal project, not for a client or a site, and was never intended to go to construction in Boullée’s time. Its scale was far beyond the building technology of the eighteenth century.",
+   "current": "Never constructed. The drawings survive in the Bibliothèque nationale de France and are widely reproduced. Boullée was rediscovered in the twentieth century and influenced architects including Aldo Rossi.",
+   "sources": [
+    [
+     "Wikipedia: Étienne-Louis Boullée",
+     "https://en.wikipedia.org/wiki/%C3%89tienne-Louis_Boull%C3%A9e"
+    ],
+    [
+     "Library of Congress / World Digital Library: Newton’s Cenotaph",
+     "https://www.loc.gov/item/2021669836/"
+    ],
+    [
+     "BnF catalogue: Coupe du Cénotaphe de Newton (de nuit)",
+     "https://catalogue.bnf.fr/ark:/12148/cb17099449m"
+    ]
+   ],
+   "rel": [
+    "tatlins-tower",
+    "palace-of-the-soviets"
+   ],
+   "added": "2026-12-21",
+   "verified": "2026-12-21",
    "watch": false
   }
  ],
@@ -1701,6 +2443,72 @@
    "kind": "added",
    "id": "palast-der-republik",
    "text": "Catalogued AF-0023: Palast der Republik."
+  },
+  {
+   "date": "2026-11-22",
+   "kind": "added",
+   "id": "torre-de-david",
+   "text": "Catalogued AF-0024: Torre de David (Centro Financiero Confinanzas)."
+  },
+  {
+   "date": "2026-11-22",
+   "kind": "added",
+   "id": "habitat-67",
+   "text": "Catalogued AF-0025: Habitat 67."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "added",
+   "id": "plan-for-greater-baghdad",
+   "text": "Catalogued AF-0026: Plan for Greater Baghdad."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "added",
+   "id": "consonno",
+   "text": "Catalogued AF-0027: Consonno."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "added",
+   "id": "sydney-opera-house",
+   "text": "Catalogued AF-0028: Sydney Opera House."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "added",
+   "id": "euston-arch",
+   "text": "Catalogued AF-0029: Euston Arch."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "revised",
+   "id": "forest-city",
+   "text": "Forest City’s master developer was renamed Pacificview Development Group after a privatisation exercise; ownership is not reported to have changed."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "added",
+   "id": "hall-of-nations",
+   "text": "Catalogued AF-0030: Hall of Nations."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "added",
+   "id": "kolmanskop",
+   "text": "Catalogued AF-0031: Kolmanskop."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "id": "kowloon-walled-city",
+   "text": "Catalogued AF-0032: Kowloon Walled City."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "added",
+   "id": "cenotaph-for-newton",
+   "text": "Catalogued AF-0033: Cenotaph for Newton."
   }
  ]
 }

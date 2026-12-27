@@ -873,6 +873,99 @@
     .socials-btn-grid { grid-template-columns: 1fr; }
   }
 
+  /* FOLLOW / LISTEN sits first in the layout grid: top of the middle column on desktop,
+     first thing under the header when the layout collapses to one column */
+  .layout { grid-template-rows: auto 1fr; }
+  .layout > .socials-panel { grid-column: 2; grid-row: 1; margin-top: 0; container-type: inline-size; }
+  .layout > .left-col { grid-column: 1; grid-row: 1 / span 2; }
+  .layout > .center-col { grid-column: 2; grid-row: 2; }
+  .layout > .right-col { grid-column: 3; grid-row: 1 / span 2; }
+  @media (max-width: 950px) {
+    .layout { grid-template-rows: none; }
+    .layout > .socials-panel, .layout > .left-col, .layout > .center-col, .layout > .right-col { grid-column: auto; grid-row: auto; }
+  }
+
+  /* NOW AIRING — swipeable release card in FOLLOW / LISTEN */
+  .airing {
+    margin: 0 0 9px;
+    background: rgba(0, 0, 0, 0.88);
+    border: 3px outset #8a4a6a;
+    box-shadow: 0 0 12px rgba(255, 75, 216, 0.3), inset 0 0 18px rgba(25, 0, 15, 0.8);
+    container-type: inline-size;
+    user-select: none; -webkit-user-select: none;
+  }
+  .airing[hidden] { display: none; }
+  .airing-head {
+    display: flex; align-items: center; gap: 7px;
+    padding: 4px 6px;
+    background: linear-gradient(90deg, rgba(255, 20, 147, 0.32), rgba(255, 75, 216, 0.06));
+    border-bottom: 2px solid #8a4a6a;
+    font-family: 'Silkscreen', 'VT323', monospace; font-weight: 700;
+    font-size: 10px; letter-spacing: 2px; color: var(--magenta);
+    text-shadow: 0 0 5px rgba(255, 75, 216, 0.7);
+  }
+  .airing-dot {
+    width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto;
+    background: #ff2a2a; box-shadow: 0 0 6px #ff2a2a, 0 0 12px rgba(255, 42, 42, 0.6);
+    animation: blink 1.5s infinite;
+  }
+  .airing.is-past .airing-dot { background: #6a4a5a; box-shadow: none; animation: none; }
+  .airing-label { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .airing-nav { display: inline-flex; align-items: center; gap: 4px; }
+  .airing-count { font-family: 'VT323', monospace; font-size: 15px; letter-spacing: 1px; color: var(--hot-pink); min-width: 28px; text-align: center; }
+  .airing-arrow {
+    font: 9px/1 'Silkscreen', monospace; color: var(--magenta);
+    background: #000; border: 2px outset #8a4a6a; padding: 3px 5px; cursor: pointer;
+  }
+  .airing-arrow:hover:not(:disabled) { background: var(--magenta); color: #000; border-style: inset; }
+  .airing-arrow:disabled { opacity: 0.3; cursor: default; }
+  .airing.is-single .airing-nav, .airing.is-single .airing-dots { display: none; }
+  .airing-view { overflow: hidden; touch-action: pan-y; cursor: grab; }
+  .airing-view.is-dragging { cursor: grabbing; }
+  .airing-track { display: flex; transition: transform 0.35s cubic-bezier(.2, .8, .2, 1); will-change: transform; }
+  .airing-view.is-dragging .airing-track { transition: none; }
+  .airing-card {
+    flex: 0 0 100%; min-width: 0; box-sizing: border-box;
+    display: flex; gap: 10px; align-items: center; padding: 9px;
+  }
+  .airing-cover {
+    flex: 0 0 42%; aspect-ratio: 1; display: block; position: relative;
+    border: 3px outset #8a4a6a; background: #000;
+    box-shadow: 0 0 14px rgba(255, 75, 216, 0.35);
+  }
+  .airing-cover img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .airing a, .airing img { -webkit-user-drag: none; user-drag: none; }
+  .airing-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+  .airing-kind {
+    font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 1.5px; color: var(--cyan);
+    text-shadow: 0 0 4px rgba(0, 229, 255, 0.6);
+  }
+  .airing-title {
+    font-family: 'TS Block Bold', 'Press Start 2P', sans-serif;
+    font-size: 15px; font-size: clamp(11px, 6.2cqw, 19px); line-height: 1.05;
+    color: var(--green); text-transform: uppercase; overflow-wrap: normal; word-break: normal; hyphens: none;
+    text-shadow: 0 0 6px rgba(57, 255, 20, 0.75);
+  }
+  .airing-date { font-family: 'VT323', monospace; font-size: 16px; letter-spacing: 1px; color: var(--yellow); }
+  .airing-cta {
+    align-self: flex-start; margin-top: 2px;
+    font-family: 'Silkscreen', monospace; font-weight: 700; font-size: 10px; letter-spacing: 1.5px;
+    color: var(--magenta); text-decoration: none; text-transform: uppercase;
+    background: #000; border: 3px outset #c98aff; padding: 6px 10px;
+    box-shadow: 0 0 10px rgba(255, 75, 216, 0.4);
+  }
+  .airing-cta:hover { background: var(--magenta); color: #000; border-style: inset; box-shadow: 0 0 18px rgba(255, 75, 216, 0.9); }
+  .airing-dots { display: flex; justify-content: center; gap: 6px; padding: 0 0 8px; }
+  .airing-dots button {
+    width: 8px; height: 8px; padding: 0; border: 1px solid var(--magenta); background: transparent; cursor: pointer;
+  }
+  .airing-dots button.on { background: var(--magenta); box-shadow: 0 0 6px var(--magenta); }
+  @container (max-width: 250px) {
+    .airing-card { flex-direction: column; align-items: stretch; }
+    .airing-cover { flex-basis: auto; width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .airing-track { transition: none; } }
+
   /* Ticker */
   .ticker-belt {
     margin-top: 14px; width: 100%; overflow: hidden;
@@ -1096,6 +1189,44 @@
 
   <div class="layout">
 
+    <!-- SOCIALS (first in the layout: top of the middle column on desktop, first under the header on phones) -->
+    <div class="socials-panel">
+      <div class="socials-panel-title"><span><span class="spin">♥</span> FOLLOW / LISTEN</span></div>
+
+      <!-- NOW AIRING: current + past releases, from releases.js -->
+      <div class="airing" id="ouAiring" hidden>
+        <div class="airing-head">
+          <span class="airing-dot" aria-hidden="true"></span>
+          <span class="airing-label" id="ouAiringLabel">NOW AIRING</span>
+          <span class="airing-nav">
+            <button type="button" class="airing-arrow" data-dir="-1" aria-label="Newer release">&#9664;</button>
+            <span class="airing-count" id="ouAiringCount">1/1</span>
+            <button type="button" class="airing-arrow" data-dir="1" aria-label="Older release">&#9654;</button>
+          </span>
+        </div>
+        <div class="airing-view" id="ouAiringView"><div class="airing-track" id="ouAiringTrack"></div></div>
+        <div class="airing-dots" id="ouAiringDots"></div>
+      </div>
+
+      <div class="socials-btn-grid">
+        <a href="https://open.spotify.com/artist/502DZZNFWb6yx9p3K7cdku" class="social-btn social-btn--spotify" target="_blank" rel="noopener">
+          <span class="social-ico">◍</span> SPOTIFY
+        </a>
+        <a href="https://music.apple.com/us/artist/origami-ultra/6829964181" class="social-btn social-btn--apple" target="_blank" rel="noopener">
+          <span class="social-ico">♫</span> APPLE MUSIC
+        </a>
+        <a href="https://www.instagram.com/origamixultra/" class="social-btn social-btn--ig" target="_blank" rel="noopener">
+          <span class="social-ico">◉</span> INSTAGRAM
+        </a>
+        <a href="https://internetjunklesinc.bandcamp.com/" class="social-btn social-btn--bandcamp" target="_blank" rel="noopener">
+          <span class="social-ico">▶</span> BANDCAMP
+        </a>
+        <a href="https://www.youtube.com/@prodorigamiultra" class="social-btn social-btn--youtube" target="_blank" rel="noopener" style="grid-column: 1 / -1;">
+          <span class="social-ico">▣</span> YOUTUBE
+        </a>
+      </div>
+    </div>
+
     <!-- LEFT -->
     <div class="left-col">
 
@@ -1173,22 +1304,6 @@
           <a href="https://origamiultrax.github.io/noisyimages/" class="beta-btn" target="_blank" rel="noopener">Noisy Images</a>
           <a href="https://origamiultrax.github.io/rainforestshowroom/#/home" class="beta-btn" target="_blank" rel="noopener">Rainforest Showroom</a>
           <a href="https://cityscapes.world/" class="beta-btn" target="_blank" rel="noopener" style="grid-column: 1 / -1;">Cityscapes</a>
-        </div>
-      </div>
-
-      <!-- SOCIALS -->
-      <div class="socials-panel">
-        <div class="socials-panel-title"><span><span class="spin">♥</span> FOLLOW / LISTEN</span></div>
-        <div class="socials-btn-grid">
-          <a href="https://www.instagram.com/origamixultra/" class="social-btn social-btn--ig" target="_blank" rel="noopener">
-            <span class="social-ico">◉</span> INSTAGRAM
-          </a>
-          <a href="https://internetjunklesinc.bandcamp.com/" class="social-btn social-btn--bandcamp" target="_blank" rel="noopener">
-            <span class="social-ico">▶</span> BANDCAMP
-          </a>
-          <a href="https://www.youtube.com/@prodorigamiultra" class="social-btn social-btn--youtube" target="_blank" rel="noopener" style="grid-column: 1 / -1;">
-            <span class="social-ico">▣</span> YOUTUBE
-          </a>
         </div>
       </div>
 
@@ -2995,5 +3110,79 @@ img {
 
 <!-- OU_SEARCH_v1 -->
 <script src="search/ou-search.js?v=1" defer></script>
+<script src="releases.js"></script>
+<script>
+/* NOW AIRING carousel: newest release first, swipe/arrows/dots/keys for older ones */
+(function () {
+  var box = document.getElementById('ouAiring'); if (!box) return;
+  var list = (window.OU_RELEASES || []).filter(function (r) { return r && r.title && r.date && r.cover; });
+  var now = new Date(), today = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+  list = list.filter(function (r) { return r.date <= today; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+  if (!list.length) return;
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var fmt = function (d) { var p = d.split('-'); return p[1] + '.' + p[2] + '.' + p[0]; };
+  var track = document.getElementById('ouAiringTrack'), view = document.getElementById('ouAiringView');
+  var dots = document.getElementById('ouAiringDots'), label = document.getElementById('ouAiringLabel'), count = document.getElementById('ouAiringCount');
+  var arrows = box.querySelectorAll('.airing-arrow');
+  track.innerHTML = list.map(function (r, i) {
+    var link = r.link ? ' href="' + esc(r.link) + '" target="_blank" rel="noopener" draggable="false"' : '';
+    return '<article class="airing-card" aria-roledescription="slide" aria-label="' + (i + 1) + ' of ' + list.length + '">' +
+      '<a class="airing-cover"' + link + ' tabindex="-1"><img src="' + esc(r.cover) + '" alt="' + esc(r.title) + ' cover" draggable="false" loading="' + (i ? 'lazy' : 'eager') + '"></a>' +
+      '<div class="airing-info"><div class="airing-kind">' + esc((r.kind || 'Release').toUpperCase()) + ' &middot; ' + (i === 0 ? 'OUT NOW' : 'PAST RELEASE') + '</div>' +
+      '<div class="airing-title">' + esc(r.title) + '</div><div class="airing-date">RELEASED ' + fmt(r.date) + '</div>' +
+      (r.link ? '<a class="airing-cta"' + link + '>LISTEN &#9656;</a>' : '') + '</div></article>';
+  }).join('');
+  dots.innerHTML = list.map(function (r, i) { return '<button type="button" aria-label="' + esc(r.title) + '"></button>'; }).join('');
+  var idx = 0, n = list.length;
+  function go(i) {
+    idx = Math.max(0, Math.min(n - 1, i));
+    track.style.transform = 'translateX(' + (-idx * 100) + '%)';
+    label.textContent = idx === 0 ? 'NOW AIRING' : 'PREVIOUSLY AIRED';
+    box.classList.toggle('is-past', idx > 0);
+    count.textContent = (idx + 1) + '/' + n;
+    arrows[0].disabled = idx === 0; arrows[1].disabled = idx === n - 1;
+    [].forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === idx); });
+  }
+  box.classList.toggle('is-single', n === 1);
+  arrows[0].addEventListener('click', function () { go(idx - 1); });
+  arrows[1].addEventListener('click', function () { go(idx + 1); });
+  [].forEach.call(dots.children, function (d, k) { d.addEventListener('click', function () { go(k); }); });
+  box.tabIndex = 0;
+  box.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { go(idx + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(idx - 1); e.preventDefault(); } });
+  /* swipe / drag */
+  var sx = 0, sy = 0, dx = 0, down = false, moved = false, horiz = null;
+  view.addEventListener('pointerdown', function (e) { if (n < 2 || (e.pointerType === 'mouse' && e.button !== 0)) return; down = true; moved = false; horiz = null; sx = e.clientX; sy = e.clientY; dx = 0; });
+  window.addEventListener('pointermove', function (e) {
+    if (!down) return;
+    dx = e.clientX - sx; var dy = e.clientY - sy;
+    if (horiz === null && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) horiz = Math.abs(dx) > Math.abs(dy);
+    if (!horiz) return;
+    moved = true; view.classList.add('is-dragging');
+    var edge = (idx === 0 && dx > 0) || (idx === n - 1 && dx < 0) ? 0.35 : 1;
+    track.style.transform = 'translateX(calc(' + (-idx * 100) + '% + ' + (dx * edge) + 'px))';
+  });
+  function end() {
+    if (!down) return; down = false; view.classList.remove('is-dragging');
+    if (moved) { var w = view.clientWidth || 1; go(Math.abs(dx) > w * 0.18 ? idx + (dx < 0 ? 1 : -1) : idx); }
+  }
+  window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
+  view.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  /* shrink each title until its longest word fits on one line (no mid-word breaks) */
+  function fit() {
+    [].forEach.call(track.querySelectorAll('.airing-title'), function (t) {
+      t.style.fontSize = ''; t.style.overflowWrap = '';
+      var size = parseFloat(getComputedStyle(t).fontSize) || 15, guard = 40;
+      while (guard-- && size > 8 && (t.scrollWidth > t.clientWidth + 0.5 || t.offsetHeight > size * 1.05 * 3 + 2)) {
+        size -= 0.5; t.style.fontSize = size + 'px';
+      }
+      t.style.overflowWrap = t.scrollWidth > t.clientWidth + 0.5 ? 'anywhere' : '';
+    });
+  }
+  box.hidden = false; go(0); fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (window.ResizeObserver) { var lw = 0; new ResizeObserver(function () { var w = view.clientWidth; if (w !== lw) { lw = w; fit(); } }).observe(view); }
+  else window.addEventListener('resize', fit);
+})();
+</script>
 </body>
 </html>
