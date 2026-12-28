@@ -869,6 +869,16 @@
     box-shadow: 0 0 20px rgba(255,0,0,0.9);
     text-shadow: 0 0 3px #000;
   }
+  .social-btn--vimeo {
+    border-color: #1ab7ea; color: #4fd0ff;
+    box-shadow: 0 0 10px rgba(26,183,234,0.35), inset 0 0 6px rgba(26,183,234,0.15);
+    text-shadow: 0 0 4px rgba(26,183,234,0.5);
+  }
+  .social-btn--vimeo:hover {
+    background: #1ab7ea; color: #000; border-color: #1ab7ea;
+    box-shadow: 0 0 20px rgba(26,183,234,0.9);
+    text-shadow: none;
+  }
   @media (max-width: 700px) {
     .socials-btn-grid { grid-template-columns: 1fr; }
   }
@@ -1221,8 +1231,11 @@
         <a href="https://internetjunklesinc.bandcamp.com/" class="social-btn social-btn--bandcamp" target="_blank" rel="noopener">
           <span class="social-ico">▶</span> BANDCAMP
         </a>
-        <a href="https://www.youtube.com/@prodorigamiultra" class="social-btn social-btn--youtube" target="_blank" rel="noopener" style="grid-column: 1 / -1;">
+        <a href="https://www.youtube.com/@prodorigamiultra" class="social-btn social-btn--youtube" target="_blank" rel="noopener">
           <span class="social-ico">▣</span> YOUTUBE
+        </a>
+        <a href="https://vimeo.com/origamiultrax" class="social-btn social-btn--vimeo" target="_blank" rel="noopener">
+          <span class="social-ico">▷</span> VIMEO
         </a>
       </div>
     </div>
@@ -1987,9 +2000,28 @@ setInterval(setDailyVerse, 60 * 60 * 1000);
   .oua-bc .oua-p { margin-top: 6px; font-size: 12px; line-height: 1.35; font-weight: 700; }
   .oua-bc .oua-cta { background: #629aa9; }
 
+  /* --- ad: new release (newest entry in releases.js) --- */
+  .oua-ga .oua-body { background: radial-gradient(circle at 50% 18%, #13407a, #050a1c 72%); padding: 8px 10px 9px; text-align: center; color: #fff; }
+  .oua-ga .oua-top { font: 700 11px Tahoma, Verdana, sans-serif; letter-spacing: 3px; color: #ffd700; text-shadow: 1px 1px 0 #000; }
+  .oua-ga .oua-art { position: relative; display: block; width: 100%; max-width: 236px; margin: 7px auto 0; aspect-ratio: 1; border: 2px solid; border-color: #808080 #fff #fff #808080; background: #000; }
+  .oua-ga .oua-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .oua-ga .oua-burst {
+    position: absolute; right: -9px; top: -11px; width: 66px; height: 66px; z-index: 1;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    background: #ffd700; color: #e00000; transform: rotate(14deg);
+    font: 400 15px/0.95 Impact, Anton, 'Arial Black', sans-serif; letter-spacing: 0.5px;
+    clip-path: polygon(50% 0%, 58.5% 13%, 71.7% 5%, 73.7% 20.3%, 89.1% 18.8%, 84.2% 33.5%, 98.7% 38.9%, 88% 50%, 98.7% 61.1%, 84.2% 66.5%, 89.1% 81.2%, 73.7% 79.7%, 71.7% 95%, 58.5% 87%, 50% 100%, 41.5% 87%, 28.3% 95%, 26.3% 79.7%, 10.9% 81.2%, 15.8% 66.5%, 1.3% 61.1%, 12% 50%, 1.3% 38.9%, 15.8% 33.5%, 10.9% 18.8%, 26.3% 20.3%, 28.3% 5%, 41.5% 13%);
+    animation: ouaPulse 0.9s steps(2, end) infinite;
+  }
+  @keyframes ouaPulse { 50% { transform: rotate(14deg) scale(1.1); } }
+  .oua-ga .oua-h { margin-top: 8px; font: 400 25px/1 Impact, Anton, 'Arial Black', sans-serif; letter-spacing: 1px; color: #fff; text-transform: uppercase; text-shadow: 2px 2px 0 #000, 0 0 12px #00e5ff; }
+  .oua-ga .oua-p { margin-top: 5px; font-size: 11px; line-height: 1.35; font-weight: 700; color: #bfe8ff; }
+  .oua-ga .oua-cta { margin-top: 8px; background: linear-gradient(90deg, #0a8f3c, #1db954 45%, #00b3d6); }
+  .oua-ga .oua-fine { margin-top: 6px; font-size: 9px; color: #8aa3c2; }
+
   .oua-ig .oua-h { font-size: 27px; } .oua-bc .oua-h { font-size: 24px; }
-  @media (max-width: 600px) { .oua { width: 252px; right: 10px; bottom: 58px; } .oua-ig .oua-h { font-size: 24px; } .oua-bc .oua-h { font-size: 22px; } .oua-wz ul { margin-top: 6px; } }
-  @media (prefers-reduced-motion: reduce) { .oua, .oua.closing { animation: none; } .oua-timer i { animation-duration: 16s; } .oua-blink { animation: none; } .oua-wz .oua-prog i { animation: none; width: 87%; } }
+  @media (max-width: 600px) { .oua { width: 252px; right: 10px; bottom: 58px; } .oua-ig .oua-h { font-size: 24px; } .oua-bc .oua-h { font-size: 22px; } .oua-wz ul { margin-top: 6px; } .oua-ga .oua-art { max-width: 176px; } .oua-ga .oua-h { font-size: 22px; } }
+  @media (prefers-reduced-motion: reduce) { .oua, .oua.closing { animation: none; } .oua-timer i { animation-duration: 16s; } .oua-blink { animation: none; } .oua-wz .oua-prog i { animation: none; width: 87%; } .oua-ga .oua-burst { animation: none; } }
 </style>
 <script>
 /* OU_POPUPS_v2 — fake 90s pop-up ads, toned down:
@@ -2025,6 +2057,26 @@ setInterval(setDailyVerse, 60 * 60 * 1000);
   };
   var ORDER = ['ig', 'yt', 'wz', 'bc'];
 
+  /* newest release from releases.js -> its own ad. Each new release is shown once to every visitor
+     on their next visit, then joins the normal rotation until the next release replaces it. */
+  function latestRelease() {
+    var d = new Date(), today = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    return (window.OU_RELEASES || []).filter(function (r) { return r && r.title && r.cover && r.link && r.date && r.date <= today; })
+      .sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; })[0] || null;
+  }
+  function releaseAd(r) {
+    var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var href = ' href="' + esc(r.link) + '" target="_blank" rel="noopener"';
+    var kind = (r.kind || 'release').toUpperCase();
+    return { cls: 'oua-ga', ico: '♫', title: String(r.title).toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_|_$/g, '') + '.exe', body:
+      '<div class="oua-top oua-blink">★ NEW ' + esc(kind) + ' ★</div>' +
+      '<a class="oua-art"' + href + '><img src="' + esc(r.cover) + '" alt="' + esc(r.title) + ' cover" draggable="false"><span class="oua-burst">OUT<br>NOW!</span></a>' +
+      '<div class="oua-h">' + esc(r.title) + '</div>' +
+      '<div class="oua-p">The new ' + esc(kind) + ' from Origami Ultra.<br>Streaming everywhere right now.</div>' +
+      '<a class="oua-cta"' + href + '>&#9654; LISTEN NOW</a>' +
+      '<div class="oua-fine">*spotify · apple music · and wherever you get your music</div>' };
+  }
+
   try { if (sessionStorage.getItem(SEEN)) return; } catch (e) {}   /* already had this visit's ad */
   var el = null;
 
@@ -2036,9 +2088,14 @@ setInterval(setDailyVerse, 60 * 60 * 1000);
   }
   function show() {
     if (document.hidden || document.querySelector('.ous.open')) { setTimeout(show, 3000); return; }  /* wait: tab hidden or search open */
-    var n = 0; try { n = parseInt(localStorage.getItem(ROT), 10) || 0; localStorage.setItem(ROT, String((n + 1) % ORDER.length)); } catch (e) {}
+    var rel = latestRelease(), relKey = rel ? 'ou_ads_rel_' + rel.date + '_' + rel.title : '', a = null;
+    if (rel) { ADS.ga = releaseAd(rel); try { if (!localStorage.getItem(relKey)) { localStorage.setItem(relKey, '1'); a = ADS.ga; } } catch (e) {} }
+    var order = rel ? ['ga'].concat(ORDER) : ORDER, n = 0;
+    try { n = parseInt(localStorage.getItem(ROT), 10) || 0; } catch (e) {}
+    if (a) { if (order[n % order.length] === 'ga') n++; }   /* just showed the release, skip its rotation slot */
+    else { a = ADS[order[n % order.length]]; n++; }
+    try { localStorage.setItem(ROT, String(n % order.length)); } catch (e) {}
     try { sessionStorage.setItem(SEEN, '1'); } catch (e) {}
-    var a = ADS[ORDER[n % ORDER.length]];
     el = document.createElement('div');
     el.className = 'oua ' + a.cls; el.setAttribute('role', 'complementary'); el.setAttribute('aria-label', 'Advertisement: ' + a.title);
     el.innerHTML = '<div class="oua-bar"><span class="oua-ico">' + a.ico + '</span><span class="oua-ttl">' + a.title + '</span>' +

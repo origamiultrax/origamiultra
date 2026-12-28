@@ -49,7 +49,7 @@
   "monument",
   "generic"
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-27",
  "records": [
   {
    "id": "palace-of-the-soviets",
@@ -296,7 +296,7 @@
     "dubailand"
    ],
    "added": "2026-10-31",
-   "verified": "2026-12-21",
+   "verified": "2026-12-27",
    "fig": "ryugyong-hotel",
    "watch": true
   },
@@ -377,7 +377,7 @@
     "meadowlands-xanadu"
    ],
    "added": "2026-10-31",
-   "verified": "2026-12-21",
+   "verified": "2026-12-27",
    "fig": "six-flags-new-orleans",
    "watch": true
   },
@@ -657,7 +657,7 @@
     "sathorn-unique-tower"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "imperial-hotel-tokyo",
@@ -762,7 +762,7 @@
     "chicago-spire"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "tatlins-tower",
@@ -875,7 +875,7 @@
     "epcot-city"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "biosphere-2",
@@ -1028,7 +1028,7 @@
     "ryugyong-hotel"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "sanzhi-ufo-houses",
@@ -1161,7 +1161,7 @@
     "palace-of-the-soviets"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "fordlandia",
@@ -1234,7 +1234,7 @@
     "forest-city"
    ],
    "added": "2026-11-01",
-   "verified": "2026-12-21"
+   "verified": "2026-12-27"
   },
   {
    "id": "robin-hood-gardens",
@@ -1513,7 +1513,7 @@
     "palace-of-the-soviets"
    ],
    "added": "2026-11-15",
-   "verified": "2026-12-21",
+   "verified": "2026-12-27",
    "watch": true
   },
   {
@@ -1671,7 +1671,7 @@
     "ryugyong-hotel"
    ],
    "added": "2026-11-22",
-   "verified": "2026-12-21",
+   "verified": "2026-12-27",
    "watch": true
   },
   {
@@ -2040,7 +2040,7 @@
     "palast-der-republik"
    ],
    "added": "2026-12-06",
-   "verified": "2026-12-21",
+   "verified": "2026-12-27",
    "watch": true
   },
   {
@@ -2322,6 +2322,156 @@
    "added": "2026-12-21",
    "verified": "2026-12-21",
    "watch": false
+  },
+  {
+   "id": "wonderland-beijing",
+   "no": "AF-0034",
+   "name": "Wonderland Amusement Park",
+   "loc": "Chenzhuang Village, Nankou, Changping District, Beijing, China",
+   "country": "China",
+   "decade": "1990s",
+   "y": 1995,
+   "type": "Theme park (unfinished)",
+   "style": "Fairy-tale theme park: a castle modelled on Disney’s, with medieval-styled village buildings",
+   "people": "Reignwood Group (developer)",
+   "status": "DM",
+   "fig": "theme-park",
+   "vision": "A theme park on the road from Beijing to the Badaling section of the Great Wall, promoted as the largest amusement park in Asia, on about 49 hectares (120 acres). Its centrepiece was to be a fairy-tale castle, surrounded by themed village buildings.",
+   "tl": [
+    [
+     "Mid-1990s",
+     "Reignwood Group begins construction outside Beijing."
+    ],
+    [
+     "1998",
+     "Construction stops with the castle and outer buildings unfinished. Reignwood later said most of the land was forestry land and that protection policy changed after the floods of 1998; other reports cite disputes over money and land with local officials and farmers."
+    ],
+    [
+     "2005",
+     "The Changping district government takes back the use rights to part of the land. Reignwood says it can use only 15 hectares."
+    ],
+    [
+     "2008",
+     "An attempt to restart construction fails."
+    ],
+    [
+     "2011",
+     "Photographs of farmers growing crops among the empty shells circulate widely in the international press."
+    ],
+    [
+     "20 Apr 2013",
+     "Demolition begins. By mid-May 2013 most of the structures have been reduced to foundations."
+    ],
+    [
+     "26 Jun 2015",
+     "A shopping mall, Badaling Outlets, opens on the site, according to Wikipedia."
+    ]
+   ],
+   "built": "The concrete and brick shell of the castle, with timber frames for its conical roofs, medieval-styled outer buildings, a main building and an unfinished car park.",
+   "happened": "Work stopped in 1998 and never resumed. Sources disagree on the reason: Reignwood pointed to changed rules on forestry land after the 1998 floods, while other accounts describe disputes over land prices with local officials and farmers. For about fifteen years the shells stood empty while farmers planted crops around them. Reignwood demolished them in 2013.",
+   "current": "Demolished. Nothing of the park remains. Reignwood said in 2013 that a luxury shopping centre would be built on the site, and Wikipedia reports that the Badaling Outlets mall opened there in 2015.",
+   "sources": [
+    [
+     "Wikipedia: Wonderland Amusement Park (Beijing)",
+     "https://en.wikipedia.org/wiki/Wonderland_Amusement_Park_(Beijing)"
+    ],
+    [
+     "China Daily: Beijing’s Wonderland amusement park demolished (13 May 2013)",
+     "http://usa.chinadaily.com.cn/china/2013-05/13/content_16496295.htm"
+    ],
+    [
+     "Atlas Obscura: Wonderland Lost: The Abandoned Beijing Amusement Park is Razed",
+     "https://www.atlasobscura.com/articles/2393"
+    ]
+   ],
+   "rel": [
+    "nara-dreamland",
+    "six-flags-new-orleans"
+   ],
+   "added": "2026-12-27",
+   "verified": "2026-12-27",
+   "watch": false
+  },
+  {
+   "id": "texcoco-airport",
+   "no": "AF-0035",
+   "name": "New Mexico City International Airport (Texcoco)",
+   "loc": "Former bed of Lake Texcoco, State of Mexico, Mexico",
+   "country": "Mexico",
+   "decade": "2010s",
+   "y": 2014,
+   "type": "International airport (cancelled under construction)",
+   "style": "Single X-shaped terminal under a lightweight glass and steel gridshell roof",
+   "people": "Foster + Partners and Fernando Romero (architects); Arup; Grupo Aeroportuario de la Ciudad de México (GACM)",
+   "status": "AB",
+   "fig": "complex",
+   "vision": "A new airport for Mexico City on the dry bed of Lake Texcoco, replacing the existing Benito Juárez airport. The first phase was to have one terminal and three runways for 68 million passengers a year, opening in 2020; later phases would add runways and terminals for about 125 million. The single terminal was to sit under a vaulted X-shaped gridshell roof, and the project was promoted as the world’s most sustainable airport.",
+   "tl": [
+    [
+     "2 Sep 2014",
+     "President Enrique Peña Nieto announces the airport in his state of the nation address."
+    ],
+    [
+     "Sep 2015",
+     "Construction begins, according to Mexican press reports; one October 2018 study gives 2016."
+    ],
+    [
+     "Sep 2017",
+     "The Mexico City Airport Trust places US$4 billion in debt, including green bonds."
+    ],
+    [
+     "30 Sep 2018",
+     "GACM reports overall progress of about 32 per cent; the runway works are the most advanced."
+    ],
+    [
+     "Oct 2018",
+     "In a non-binding consultation organised by president-elect Andrés Manuel López Obrador, about 70 per cent of roughly one million participants vote against Texcoco and for an airport at the Santa Lucía air base. He announces the cancellation on 29 October."
+    ],
+    [
+     "Dec 2018 – Jan 2019",
+     "Work is suspended after the change of government, and GACM ends the construction contracts. Sources give 27 December 2018 and 4 January 2019 as the end of the works."
+    ],
+    [
+     "Mar 2022",
+     "Felipe Ángeles International Airport opens at Santa Lucía. The Texcoco site is decreed a protected natural area the same month."
+    ],
+    [
+     "30 Aug 2024",
+     "The Parque Ecológico Lago de Texcoco is inaugurated on the site."
+    ]
+   ],
+   "built": "Foundations, parts of the runways, drainage and other early works across the lake-bed site. The terminal was not built above its foundations.",
+   "happened": "The incoming government cancelled the project, calling it too costly and environmentally damaging, and redirected the capital’s new airport to Santa Lucía. Estimates of what the cancellation cost differ widely between sources; in 2021 Mexico’s Superior Audit Office put it at 113 billion pesos.",
+   "current": "Abandoned as an airport. The site has been turned into the Parque Ecológico Lago de Texcoco, a protected natural area. Press reports in 2024 said the park was not yet finished.",
+   "sources": [
+    [
+     "Wikipedia: Mexico City Texcoco Airport",
+     "https://en.wikipedia.org/wiki/Mexico_City_Texcoco_Airport"
+    ],
+    [
+     "Dezeen: Foster + Partners’ Mexico City airport nixed by public vote (30 Oct 2018)",
+     "https://www.dezeen.com/2018/10/30/foster-partners-fernando-romero-mexico-city-airport-nixed-public-vote/"
+    ],
+    [
+     "La República: En el cancelado aeropuerto de México quedarán enterrados más de US$1.781 millones (1 Nov 2018)",
+     "https://www.larepublica.co/globoeconomia/en-el-cancelado-aeropuerto-de-mexico-quedaran-enterrados-mas-de-us-1-781-millones-2788956"
+    ],
+    [
+     "Expansión: Hasta aquí llegó el aeropuerto de Texcoco (3 Jan 2019)",
+     "https://expansion.mx/empresas/2019/01/03/hasta-aqui-llego-el-aeropuerto-de-texcoco"
+    ],
+    [
+     "Expansión Política: AMLO y Sheinbaum inauguran el Parque Ecológico Lago de Texcoco (30 Aug 2024)",
+     "https://politica.expansion.mx/presidencia/2024/08/30/amlo-y-sheinbaum-inauguran-el-parque-ecologico-lago-de-texcoco"
+    ]
+   ],
+   "rel": [
+    "chicago-spire",
+    "dubailand"
+   ],
+   "added": "2026-12-27",
+   "verified": "2026-12-27",
+   "watch": true
   }
  ],
  "log": [
@@ -2509,6 +2659,18 @@
    "kind": "added",
    "id": "cenotaph-for-newton",
    "text": "Catalogued AF-0033: Cenotaph for Newton."
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "added",
+   "id": "wonderland-beijing",
+   "text": "Catalogued AF-0034: Wonderland Amusement Park."
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "added",
+   "id": "texcoco-airport",
+   "text": "Catalogued AF-0035: New Mexico City International Airport (Texcoco)."
   }
  ]
 }
