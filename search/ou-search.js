@@ -10,7 +10,7 @@
   'use strict';
   if (window.OUSearch) return;
 
-  var VERSION = '2';
+  var VERSION = '3';
   var SCRIPT = document.currentScript;
   var ROOT = (function () {
     try { return new URL('../', SCRIPT && SCRIPT.src ? SCRIPT.src : location.href).href; }
@@ -242,7 +242,7 @@
   /* ------------------------------------------------------------------ engine */
   var DOCS = null, POST = null, VOCAB = null, IDF = null, loading = null, loadFailed = false;
   var PRIOR = { section: 1.25, album: 1.4, gallery: 1.3, book: 1.3, concept: 1.3, video: 1.2, link: 1.15,
-                track: 1.05, radio: 0.95, photo: 0.95, uw: 0.95, bpage: 0.85, spage: 0.85 };
+                track: 1.05, radio: 0.95, photo: 0.95, uw: 0.95, bpage: 0.85, spage: 0.85, article: 1.3 };
 
   function build(data) {
     var docs = data.docs, post = new Map();
@@ -418,6 +418,7 @@
     { id: 'visuals', label: 'VISUALS', c: '#00e5ff' },
     { id: 'museum', label: 'MUSEUM', c: '#ffb347' },
     { id: 'books', label: 'BOOKS', c: '#ffd700' },
+    { id: 'writings', label: 'WRITINGS', c: '#c98aff' },
     { id: 'concepts', label: 'CONCEPTS', c: '#39ff14' },
     { id: 'site', label: 'SITE + LINKS', c: '#ff6ec7' }
   ];
@@ -431,6 +432,7 @@
       case 'gallery': return d.c === 'visuals' ? 'ARCHIVE' : 'EXHIBIT';
       case 'photo': return /GRAFX/i.test(d.s) ? 'GRAFX' : 'PHOTO';
       case 'book': return 'BOOK';
+      case 'article': return 'ARTICLE';
       case 'bpage': return 'PAGE';
       case 'spage': return 'SCRIPT';
       case 'concept': return 'CONCEPT';
